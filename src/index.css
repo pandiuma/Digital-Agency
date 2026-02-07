@@ -1,0 +1,121 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 10%;
+  background: navy;
+  color: white;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav-links a.active {
+  color: #38bdf8;
+}
+
+/* Hero */
+.hero {
+  height: 90vh;
+  background: linear-gradient(135deg, #6366f1, #9333ea);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 10%;
+}
+
+.btn-primary {
+  margin-top: 20px;
+  padding: 12px 24px;
+  background: white;
+  color: #4f46e5;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Services */
+.services {
+  padding: 80px 10%;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.service-card {
+  padding: 30px;
+  border-radius: 12px;
+ background-color: lightcoral;
+}
+
+/* Counter */
+.counter {
+  display: flex;
+  justify-content: space-around;
+  padding: 60px 10%;
+  background: #020617;
+  color: white;
+}
+
+.counter-item h3 {
+  font-size: 32px;
+}
+
+/* Clients */
+.clients {
+  padding: 80px 10%;
+}
+
+.client-slider {
+  display: flex;
+  gap: 40px;
+  overflow-x: auto;
+  margin-top: 20px;
+  background-color: lightpink;
+}
+
+.client-logo {
+  font-weight: 600;
+  min-width: 120px;
+}
+
+/* Testimonials */
+.testimonials {
+  padding: 80px 10%;
+  background: #f1f5f9;
+}
+
+.testimonial-card {
+  max-width: 600px;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 30px;
+  background: navy;
+  color: white;
+}
